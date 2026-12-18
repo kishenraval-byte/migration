@@ -27,7 +27,7 @@ This repository's session runs Kishen's Saturday `weekly-continuous-improvement-
 ## Open items as of 18 Dec 2026
 
 Kishen answered the 12 Dec review on 18 Dec; the results are appended to the 12 Dec report. Still open:
-- Q3 Loya: confirm that accepting Loya's late-delivery article also accepts its clock (it starts only after GA approval and the 50% advance). Also unruled: the shorter inspection and drawing-review periods, 25/25/50 payment, and Loya's notice of revised rates.
+- Q3 Loya: ruled 18 Dec. The penalty clock runs from the advance payment, with a 15-day grace period. Inspection notice stays 14 days and drawing review stays 10 working days. The R5 draft to Abhinay (Cc Mohit) challenges Loya's cuts. Still unruled: the 25/25/50 payment and Loya's notice of revised rates.
 - The term sheet row 8 fallback still says "grace ≤ 2 weeks" against the new 15-day standard.
 - The company-mailbox scan task (trig_01JydZYmE4TuGuKPo4dVfZZK) needs the Microsoft 365 connector added by Kishen.
 - The CHANGELOG and rules.md text for Q1–Q5 waits for the Mac session (`_maintenance/2026-12-18 release record (capex Q1–Q5).md`).
