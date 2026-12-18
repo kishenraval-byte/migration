@@ -1,6 +1,6 @@
 # Context: weekly continuous-improvement review (Kishen Raval)
 
-This repository's session runs Kishen's Saturday `weekly-continuous-improvement-review` (trig_01DpWVHZCoVFDgKJSN8aWxE6, 10:00 EAT) and the reminders it sets. The trigger's stored prompt governs every run; this file adds what earlier runs learned. Last updated 17 Dec 2026.
+This repository's session runs Kishen's Saturday `weekly-continuous-improvement-review` (trig_01DpWVHZCoVFDgKJSN8aWxE6, 10:00 EAT) and the reminders it sets. The trigger's stored prompt governs every run; this file adds what earlier runs learned. Last updated 18 Dec 2026.
 
 ## Where things are (OneDrive, driveId `b!a5iyc_7yqEO0QcqhUcuIjpjr2cIfJPlNhAp1FTyq03M6CejBkAUzQ54ZGhu-5VZp`)
 
@@ -24,10 +24,11 @@ This repository's session runs Kishen's Saturday `weekly-continuous-improvement-
 5. **A routine that posts into its own session** (the Nightly refresh, the folder-context roll-up and the cleanup) can only have its prompt changed from that session. `update_trigger` from here is refused. Give Kishen the exact old and new text to paste.
 6. **Permission prompts.** The allow list in `.claude/settings.json` already covers the OneDrive writes and draft tools and is on the default branch. On 15 Dec Kishen asked for regular approvals to be always-approve, yet the prompt still appeared. The likely remaining causes are outside the repository: the connector's per-tool setting in claude.ai, or the session mode (Auto).
 
-## Open items as of 17 Dec 2026
+## Open items as of 18 Dec 2026
 
-- 12 Dec review: approvals 1–7 and contract questions Q1–Q5 not yet answered.
-- Fix H (Dropbox read-only from 15 Dec for the folder-context roll-up): Kishen still has to paste the new step 4 text into the roll-up's own session; the text is in the 15 Dec chat message. The cleanup routine stays on until its last dated folder is deleted, then it is disabled.
-- The fix H note was not appended to the 12 Dec report, because Kishen declined the write prompt on 15 Dec. A backup exists in `_releases/2026-12-12 (before continuous-improvement review)/`.
-- Still waiting on Kishen from 8 Dec: paste the MIS line, approve the Agent-context line on the Mac, and add the admin address to the Shanaya Sent Items draft.
-- The HSM SAP ransomware report of 5 Dec was unread at the 12 Dec review.
+Kishen answered the 12 Dec review on 18 Dec; the results are appended to the 12 Dec report. Still open:
+- Q3 Loya: confirm that accepting Loya's late-delivery article also accepts its clock (it starts only after GA approval and the 50% advance). Also unruled: the shorter inspection and drawing-review periods, 25/25/50 payment, and Loya's notice of revised rates.
+- The term sheet row 8 fallback still says "grace ≤ 2 weeks" against the new 15-day standard.
+- The company-mailbox scan task (trig_01JydZYmE4TuGuKPo4dVfZZK) needs the Microsoft 365 connector added by Kishen.
+- The CHANGELOG and rules.md text for Q1–Q5 waits for the Mac session (`_maintenance/2026-12-18 release record (capex Q1–Q5).md`).
+- Triage rules are numbered to T33; the next rule is T34. triage-learning.md is 40,538 B, at the 40 KB limit: put further rules in a release record.
