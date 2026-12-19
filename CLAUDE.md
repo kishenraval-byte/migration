@@ -1,6 +1,6 @@
 # Context: weekly continuous-improvement review (Kishen Raval)
 
-This repository's session runs Kishen's Saturday `weekly-continuous-improvement-review` (trig_01DpWVHZCoVFDgKJSN8aWxE6, 10:00 EAT) and the reminders it sets. The trigger's stored prompt governs every run; this file adds what earlier runs learned. Last updated 18 Dec 2026.
+This repository's session runs Kishen's Saturday `weekly-continuous-improvement-review` (trig_01DpWVHZCoVFDgKJSN8aWxE6, 10:00 EAT) and the reminders it sets. The trigger's stored prompt governs every run; this file adds what earlier runs learned. Last updated 19 Dec 2026.
 
 ## Where things are (OneDrive, driveId `b!a5iyc_7yqEO0QcqhUcuIjpjr2cIfJPlNhAp1FTyq03M6CejBkAUzQ54ZGhu-5VZp`)
 
@@ -14,6 +14,8 @@ This repository's session runs Kishen's Saturday `weekly-continuous-improvement-
 | `Claude/Email loop/scoreboard.md` | 01XDSR5VYWEE5UG2YJ75HKQBWGBTVHEHYR |
 | Root `CLAUDE.md` (over 40 KB: never rewrite through the connector) | 01XDSR5V2RSMBBK2IUGFAZCQ5IN56D4ZYN |
 | 12 Dec report | 01XDSR5V5FZL5SZQIAWFB3YHUDX7BWQNUU |
+| 19 Dec report | 01XDSR5V5BD7HS3UK4LVAK7LLCRABY55QF |
+| `references/triage-learning 2026-12.md` (weekly email sections) | 01XDSR5VYO6JBEPQBTOVDINDU5AIGVCB4N |
 
 ## Lessons from earlier runs
 
@@ -29,6 +31,7 @@ This repository's session runs Kishen's Saturday `weekly-continuous-improvement-
 Kishen answered the 12 Dec review on 18 Dec; the results are appended to the 12 Dec report. Still open:
 - Q3 Loya: ruled 18 Dec. The penalty clock runs from the advance payment, with a 15-day grace period. Inspection notice stays 14 days and drawing review stays 10 working days. The R5 draft to Abhinay (Cc Mohit) challenges Loya's cuts. Still unruled: the 25/25/50 payment and Loya's notice of revised rates.
 - The term sheet row 8 fallback still says "grace ≤ 2 weeks" against the new 15-day standard.
-- The company-mailbox scan task (trig_01JydZYmE4TuGuKPo4dVfZZK) needs the Microsoft 365 connector added by Kishen.
+- Company-mailbox scan: connector added; ran 19 Dec. Its prompt still says "never a grace period" (19 Dec approval 6).
+- 19 Dec review: approvals 1–10 and Q1–Q5 wait for Kishen's reply (report section 4). Proposed T34–T36 and B90 are not in force.
 - The CHANGELOG and rules.md text for Q1–Q5 waits for the Mac session (`_maintenance/2026-12-18 release record (capex Q1–Q5).md`).
 - Triage rules are numbered to T33; the next rule is T34. triage-learning.md is 40,538 B, at the 40 KB limit: put further rules in a release record.
